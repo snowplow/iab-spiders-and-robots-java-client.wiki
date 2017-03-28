@@ -1,5 +1,3 @@
-## Usage
-
 ### Initialization
 
 You must initialize your IAP checker with:
