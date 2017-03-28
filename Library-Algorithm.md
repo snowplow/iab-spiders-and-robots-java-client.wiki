@@ -1,5 +1,3 @@
-## Algorithm
-
 #### 1. IP checks
 
 First we check the IP address.
