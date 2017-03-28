@@ -26,11 +26,11 @@ iabResponse.reason = FAILED_UA_INCLUDE
 iabResponse.primaryImpact = UNKNOWN
 ```
 
-If we have found UA in the record with `active flag =  0 (false)`, we should check the `inactive date`:
+If we have found UA in the record with `active_flag =  0 (false)`, we should check the `inactive_date`:
 
-  1. if `inactive date` is not present, then we entirely ignore current record and go to the next one
-  2. if `inactive date` is present and `inactive date <= accurateAt` then  ignore current record and go to the next one
-  3. if `inactive date` is present and `accurateAt < inactive date` then return above result (with `iabResponse.spiderOrRobot = true`)
+  1. if `inactive_date` is not present, then we entirely ignore current record and go to the next one
+  2. if `inactive_date` is present and `inactive_date <= accurateAt` then  ignore current record and go to the next one
+  3. if `inactive_date` is present and `accurateAt < inactive_date` then return above result (with `iabResponse.spiderOrRobot = true`)
 
 
 Else continue...
