@@ -22,7 +22,7 @@ IabClient client = new IabClient(ipFile, excludeUaFile, includeUaFile);
 
 For example files see the 
 [test/resources](https://github.com/snowplow/iab-spiders-and-robots-java-client/tree/master/src/test/resources) 
-sub-folder in this repo.
+sub-folder of the library repo.
 
 ### Performing a check
 
