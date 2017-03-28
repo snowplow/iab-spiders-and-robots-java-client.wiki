@@ -1,6 +1,6 @@
-### Usage
+## Usage
 
-#### Initialization
+### Initialization
 
 You must initialize your IAP checker with:
 
@@ -26,7 +26,7 @@ For example files see the
 [test/resources](https://github.com/snowplow/iab-spiders-and-robots-java-client/tree/master/src/test/resources) 
 sub-folder in this repo.
 
-#### Performing a check
+### Performing a check
 
 Let's assume that we have the following inputs:
 
@@ -51,7 +51,7 @@ In `check()`, the `accurateAt` is taken to be `now()` for the purposes of checki
 
 In `checkAt()`, the `accurateAt` must not be null.
 
-#### The IabResponse
+### The IabResponse
 
 The `IabResponse` is a POJO with the following fields:
 
@@ -62,9 +62,9 @@ iabResponse.reason = FAILED_IP_EXCLUDE | FAILED_UA_INCLUDE | FAILED_UA_EXCLUDE |
 iabResponse.primaryImpact = PAGE_IMPRESSIONS | AD_IMPRESSIONS | PAGE_AND_AD_IMPRESSIONS | UNKNOWN | NONE
 ```
 
-#### Algorithm
+## Algorithm
 
-##### 1. IP checks
+#### 1. IP checks
 
 First we check the IP address.
 
@@ -79,7 +79,7 @@ iabResponse.primaryImpact = UNKNOWN
 
 Else continue...
 
-##### 2. Include UA checks
+#### 2. Include UA checks
 
 Run a check for the useragent in the include file, making sure to take into account whether the pattern must match at the beginning of the useragent or not. 
 
@@ -101,7 +101,7 @@ If we have found UA in the record with `active flag =  0 (false)`, we should che
 
 Else continue...
 
-##### 3. Exclude UA checks
+#### 3. Exclude UA checks
 
 Run a check for the useragent in the exclude file, making sure to take into account any exceptions to the pattern and whether the pattern must match at the beginning of the useragent or not.
 
