@@ -31,7 +31,7 @@ Let's assume that we have the following inputs:
 ```java
 String useragent = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.10; rv:50.0) Gecko/20100101 Firefox/50.0";
 InetAddress ipAddress = InetAddress.getByName("128.101.101.101");
-Date accurateAt = new Date(2017, 2, 28);
+Date accurateAt = new GregorianCalendar(2017, 2, 28).getTime();
 ```
 
 where `accurateAt` is the datetime as of when the `useragent` and `ipAddress` are accurate.
